@@ -196,7 +196,7 @@ export default function Home() {
         border: `1px solid ${theme.border}`,
         borderRadius: '20px',
         padding: '30px',
-        boxShadow: '0 8px 32px rgba(139, 125, 107, 0.1)'
+        boxShadow: '0 20px 60px rgba(139, 125, 107, 0.3), 0 8px 32px rgba(139, 125, 107, 0.2)'
       },
       input: {
         width: '100%',
